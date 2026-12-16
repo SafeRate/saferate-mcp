@@ -25,8 +25,9 @@ itself runs on Safe Rate's infrastructure, and its source code is not published.
 
 ## Connect
 
-**Claude** (claude.ai and the desktop app): Settings → Connectors → Add custom
-connector, URL `https://mcp.saferate.com/mcp`.
+**Claude** (claude.ai and the desktop app): add Safe Rate from Claude's
+[connector directory](https://claude.ai/directory/connectors/safe-rate), or by hand
+under Settings → Connectors → Add custom connector, URL `https://mcp.saferate.com/mcp`.
 
 **Claude Code**
 
@@ -34,7 +35,8 @@ connector, URL `https://mcp.saferate.com/mcp`.
 claude mcp add --transport http saferate https://mcp.saferate.com/mcp
 ```
 
-**ChatGPT**: search for Safe Rate in the app directory.
+**ChatGPT**: install the Safe Rate plugin from ChatGPT's
+[plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6aecb341049c8191abeaa83b60692e0d).
 
 **Any other client** that supports remote Streamable HTTP servers: see
 [`examples/`](examples).
